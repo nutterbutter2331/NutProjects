@@ -1,6 +1,6 @@
 # Hello
 
-## Welcome to my page i guess
+Welcome to my page!
 
 My name is Nut! or at least, that's what the internet calls me.
 
