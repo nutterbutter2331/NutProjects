@@ -4,13 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "nuoRobloxAPI"
-version = "1.0.0"
+version = "1.0.1"
 description = "An unofficial Roblox API SDK for python"
 dependencies = [
     "requests",
     "python-dotenv"
 ]
 requires-python = ">=3.1.0"
+readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
