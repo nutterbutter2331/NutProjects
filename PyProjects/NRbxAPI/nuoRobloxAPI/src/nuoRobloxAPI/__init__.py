@@ -12,7 +12,8 @@ import os
 from urllib.parse import quote
 from typing import Any, Iterable, Literal
 
-from .src.universeAPI import UniverseAPI
-from .src.robloxAPI import RobloxAPI
+from .apis.userAPI import UserAPI
+from .apis.universeAPI import UniverseAPI
+from .apis.robloxAPI import RobloxAPI
 
 del requests, json, os, quote, Any, Iterable, Literal

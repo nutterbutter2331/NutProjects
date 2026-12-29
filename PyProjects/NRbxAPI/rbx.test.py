@@ -1,6 +1,6 @@
 import os
 
-from nuoRobloxAPI import RobloxAPI
+from nuoRobloxAPI.src.nuoRobloxAPI import RobloxAPI
 from pprint import pprint
 from dotenv import load_dotenv
 
