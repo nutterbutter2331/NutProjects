@@ -1,11 +1,13 @@
 from urllib.parse import quote
 from typing import Any, TYPE_CHECKING
-from .essential import Snowflake
+from .essential import Snowflake, roblox_website
 
 if TYPE_CHECKING:
     from .robloxAPI import RobloxAPI
 
 class UniverseAPI(Snowflake):
+    GAMES = roblox_website("games")
+
     def __init__(self, universeId: str | int, RBXAPI: "RobloxAPI", *, RES_SERVERS_ON_EXIT: bool = False):
         """
         Initializes a new UniverseAPI with universeId and RBXAPI
@@ -279,3 +281,11 @@ class UniverseAPI(Snowflake):
                 "Content-Type":"application/json"
             }
         )
+    def is_private_servers_enabled(self):
+        """Checks if private servers are enabled in the universe."""
+        response = self.rbx._request(
+            "GET",
+            f"/v1/private-servers/enabled-in-universe/{quote(self.strId)}",
+            base_url=self.GAMES
+        )
+        return response["privateServersEnabled"]
