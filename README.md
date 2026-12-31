@@ -1,8 +1,9 @@
 # Hello
 
-Welcome to my page!
+Welcome to my page... *err, well... to be exact...* 
+*GitHub page!*
 
-My name is Nut! or at least, that's what the internet calls me.
+My name is **Nut**! *or* at least, that's what the internet calls me.
 
 My real name is **Zayn**, I know, kinda wacky.
 
