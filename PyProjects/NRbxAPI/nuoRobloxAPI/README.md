@@ -4,7 +4,7 @@
 [![Roblox Group](https://img.shields.io/badge/Roblox_Group-Nut_Corp-black?logo=roblox)](https://www.roblox.com/communities/228005598/Nut-Corp#!/about)
 [![Discord](https://img.shields.io/badge/Discord_Server-Nut.com-blue?logo=discord)](https://discord.gg/Fw2sJUnNwc)
 
-![Support](https://img.shields.io/badge/Support_For_%28Not_Accurate%29-%3E%3D3.1.1-green?logo=python)
+![Support](https://img.shields.io/badge/Support_For_%28Not_Accurate%29-%3E%3D3.11-green?logo=python)
 
 **N**ut's **U**n**O**fficial **Roblox API** interpreter.
 

@@ -19,31 +19,42 @@ class RobloxAPI:
             for v in iterable:
                 if all(v.get(key) == value for key, value in kwargs.items()):
                     return v
-    def __init__(self, api_key: str | None = None, *, LOAD_DOTENV=False):
+    def __init__(self, api_key: str | None = None, ROBLOSECURITY: str | None = None, *, LOAD_DOTENV=False):
         """
         Returns a new RobloxAPI with x-api-key as api_key
         
         Args:
             api_key (str | None): Your roblox API key. 
                 (If not given, tries to load from environment variable "ROBLOX_API_KEY")
+            ROBLOSECURITY (str | None): Your `.ROBLOSECURITY`.
+                (If not given, tries to load from environment variable "ROBLOSECURITY")
             LOAD_DOTENV (bool): 
                 (Keyword-Only) Whether to load your .env file or not.
         """
         if LOAD_DOTENV:
             load_dotenv(verbose=True)
         self.apikey = api_key or os.getenv("ROBLOX_API_KEY")
+        self.robloxsecurity = ROBLOSECURITY or os.getenv("ROBLOSECURITY")
 
-        if not self.apikey:
+        if not (self.apikey or self.robloxsecurity):
             raise ValueError(
-                "Roblox API operations require an API key!\n"
+                "Roblox API operations require an Authentication!\n"
                 "Provide one through api_key or set "
                 "ROBLOX_API_KEY in your environment."
             )
 
         self.session = requests.Session()
-        self.session.headers.update({
-            "x-api-key": self.apikey
-        })
+        if self.apikey:
+            self.session.headers.update({
+                "x-api-key": self.apikey
+            })
+        if self.robloxsecurity:
+            self.session.cookies.set(
+                ".ROBLOSECURITY",
+                self.robloxsecurity,
+                domain=".roblox.com"
+            )
+
 
     # SHARED HTTP HANDLER
 

@@ -1,7 +1,7 @@
 # Hello
 
-Welcome to my page... *err, well... to be exact...* 
-*GitHub page!*
+Welcome to my page... *err, well... to be exact...*
+**GitHub** page!
 
 My name is **Nut**! *or* at least, that's what the internet calls me.
 
